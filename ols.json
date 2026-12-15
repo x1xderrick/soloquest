@@ -1,6 +1,7 @@
 {
 	"$schema": "https://raw.githubusercontent.com/DanielGavin/ols/master/misc/ols.schema.json",
 	"collections": [
+		{ "name": "local", "path": "C:/Users/derri/Dev/odin/_LIBS"}
 	],
 	"enable_semantic_tokens": false,
 	"enable_document_symbols": true,
@@ -11,3 +12,4 @@
 	"checker_args": "-vet -strict-style",
 	"verbose": true
 }
+
